@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mem0-nextjs-security-agent"
+version = "0.1.0"
+description = "Next.js のセキュリティ相談エージェント: 公式ドキュメントから作った mem0 の記憶を Claude Agent SDK で使う検証用サンプル"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+authors = [{ name = "shibazuke" }]
+# 検証したバージョンに固定している（mem0 は 2.x で挙動が大きく変わったため）
+dependencies = [
+    "anthropic==2.14.0",
+    "claude-agent-sdk==0.2.189",
+    "fastembed==0.9.1",
+    "mem0ai==2.2.1",
+    "qdrant-client==1.20.0",
+]
+
+[project.scripts]
+nextjs-sec-agent = "nextjs_security_agent.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

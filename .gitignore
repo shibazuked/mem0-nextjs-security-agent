@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# mem0 の保存先（記憶・会話の原文を含むのでコミットしない）
+mem0_db/
+mem0_db_experiment/
+
+# 秘密情報・ローカル設定
+.env
+.claude/settings.local.json
+
+# Python のビルド成果物
+*.egg-info/
+build/
+dist/
